@@ -1,0 +1,44 @@
+{
+  "name": "SystemSetting",
+  "type": "object",
+  "properties": {
+    "geo_a_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "geo_b_enabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "geo_mock": {
+      "type": "boolean",
+      "default": false
+    },
+    "email_fail": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
