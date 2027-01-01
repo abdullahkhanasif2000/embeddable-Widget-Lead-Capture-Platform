@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    command: node src/server.js
+    ports:
+      - "3000:3000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DB_PATH: /app/data/studio.db
+    volumes:
+      - studio-data:/app/data
+  worker:
+    build: .
+    command: node src/worker.js
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DB_PATH: /app/data/studio.db
+    volumes:
+      - studio-data:/app/data
+    depends_on:
+      - api
+volumes:
+  studio-data:
