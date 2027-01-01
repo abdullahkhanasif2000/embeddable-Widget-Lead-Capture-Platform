@@ -48,5 +48,13 @@ pasted that real output into `EVIDENCE.md`.
 
 ## My own notes
 
-<!-- Add entries as you work: what you asked an AI, what it got wrong, what you changed and why. -->
-- 
+- ## My own notes
+
+- I used AI tools to build this project. Claude also added `capstone.yaml` and
+  `LICENSE`, and helped update `EVIDENCE.md` and this log.
+- I ran the project on my Windows 10 laptop with Node 26.15.1. All 28 tests passed.
+- I created my own Discord webhook, approved the community variant, scheduled it
+  and confirmed that the message appeared in my channel.
+- Problems I hit: I first ran `npm install` outside the project folder, and my
+  first `curl` commands failed because the server was not running.
+
